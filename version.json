@@ -1,8 +1,8 @@
 {
-  "version": "2.7.1",
-  "versionCode": 20701,
-  "apkUrl": "https://github.com/zhaclew/jm-builds/releases/download/v2.7.1/app-2.7.1.apk",
-  "sha256": "0C58EE72358BB0A2958745CE79E938BD4F4D13B6F4C7373AAAC7CB12DDABC3A9",
-  "size": 5642538,
-  "notes": "储存点重做，目录换成四列按钮\n\n- 从漫画退回列表不再闪一下重排，也不会莫名跳到别的位置\n- 目录默认四列按钮（拷贝漫画 X 那套），一屏多点几话；设置里仍可切两列或单列\n- 明细页与相关漫画共用同一套补位逻辑，位置够不着时等列表长高再补"
+  "version": "2.7.2",
+  "versionCode": 20702,
+  "apkUrl": "https://github.com/zhaclew/jm-builds/releases/download/v2.7.2/app-2.7.2.apk",
+  "sha256": "64A260F0E4D22418F8BB582762EF9315ECFBCA1E63CFFDF47C307C6572AA3E1D",
+  "size": 5432429,
+  "notes": "目录四列真正生效\n\n- 旧版本存过「单列」配置的，这次升级会自动切到四列按钮\n- 迁移只做一次，之后自己在设置里选单列不会被改回去"
 }
