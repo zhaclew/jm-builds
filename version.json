@@ -1,8 +1,8 @@
 {
-  "version": "2.7.3",
-  "versionCode": 20703,
-  "apkUrl": "https://github.com/zhaclew/jm-builds/releases/download/v2.7.3/app-2.7.3.apk",
-  "sha256": "BC0F6EE2FBE3A54F4D8E270CF9413C7FF9E42695C2EEE34EEDF1AF109066F284",
-  "size": 5432589,
-  "notes": "连点返回不再弹错误条\n\n- 快速连点返回时，浏览器会跳过上一次页面转场；这次拒绝现在被静默处理，不再弹「Promise错误」\n- 旧版本存过「单列」目录配置的，这次升级自动切到四列按钮（只迁一次）\n- 页面切换本身不受影响，照常一层层返回"
+  "version": "2.7.4",
+  "versionCode": 20704,
+  "apkUrl": "https://github.com/zhaclew/jm-builds/releases/download/v2.7.4/app-2.7.4.apk",
+  "sha256": "0E23DA5FE75281A1AA8C6D9AF29CB2CE6E53B241AF9111B7253CAADA180F138D",
+  "size": 5432929,
+  "notes": "目录按钮只留第 N 话\n\n- 四列按钮不再被书名截成「满意度…」，只显示第16话、第01卷这样的章节号\n- 番外这类没有编号的短标题原样保留，长标题没有编号时用话数兜底\n- 单列模式仍然显示完整话名"
 }
