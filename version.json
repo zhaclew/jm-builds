@@ -1,8 +1,8 @@
 {
-  "version": "2.6.0",
-  "versionCode": 20600,
-  "apkUrl": "https://github.com/zhaclew/jm-builds/releases/download/v2.6.0/app-2.6.0.apk",
-  "sha256": "BA098E2D9D6ED0E813A5AC2F91CAC471104E7A3C5EE36DBC704E6EF4E5AD6EB6",
-  "size": 5740143,
-  "notes": "JM极简版 2.6.0\n\n· 顶栏不再和手机状态栏（时间、电量、信号）重叠，底栏也避开手势条\n· 底栏来回切换首页与分类不再重新加载列表，切回来就是原来那批内容和位置\n· 左侧菜单里的官方广告位移除\n· 左侧菜单的设置区只保留四个选项，去掉中间那行版本说明"
+  "version": "2.7.0",
+  "versionCode": 20700,
+  "apkUrl": "https://github.com/zhaclew/jm-builds/releases/download/v2.7.0/app-2.7.0.apk",
+  "sha256": "9D775D4FFB59EC11192933145C410131381CC9B9EAAE6C4D79B4CDFB1D99E534",
+  "size": 5641395,
+  "notes": "JM极简版 2.7.0\n\n· 点更新 3 秒没有反应立刻换下一条直链，不再干等\n· 分类子标签、搜索的类型与排序、周榜各期各自记住内容，切回不重新加载\n· 相关漫画逐级返回：相关3 → 相关2 → 相关1 → 原漫画\n· 首页分段、分类子标签、详情与相关漫画的滚动位置都记成储存点\n· 左侧菜单设置区贴底，四个选项之间留出间隔"
 }
