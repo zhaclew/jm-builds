@@ -1,8 +1,8 @@
 {
-  "version": "2.7.2",
-  "versionCode": 20702,
-  "apkUrl": "https://github.com/zhaclew/jm-builds/releases/download/v2.7.2/app-2.7.2.apk",
-  "sha256": "64A260F0E4D22418F8BB582762EF9315ECFBCA1E63CFFDF47C307C6572AA3E1D",
-  "size": 5432429,
-  "notes": "目录四列真正生效\n\n- 旧版本存过「单列」配置的，这次升级会自动切到四列按钮\n- 迁移只做一次，之后自己在设置里选单列不会被改回去"
+  "version": "2.7.3",
+  "versionCode": 20703,
+  "apkUrl": "https://github.com/zhaclew/jm-builds/releases/download/v2.7.3/app-2.7.3.apk",
+  "sha256": "BC0F6EE2FBE3A54F4D8E270CF9413C7FF9E42695C2EEE34EEDF1AF109066F284",
+  "size": 5432589,
+  "notes": "连点返回不再弹错误条\n\n- 快速连点返回时，浏览器会跳过上一次页面转场；这次拒绝现在被静默处理，不再弹「Promise错误」\n- 旧版本存过「单列」目录配置的，这次升级自动切到四列按钮（只迁一次）\n- 页面切换本身不受影响，照常一层层返回"
 }
