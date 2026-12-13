@@ -1,8 +1,8 @@
 {
-  "version": "2.5.0",
-  "versionCode": 20500,
-  "apkUrl": "https://github.com/zhaclew/jm-builds/releases/download/v2.5.0/app-2.5.0.apk",
-  "sha256": "C04E7EC871ECD496251D1DFB4E4B508C62865494B116E748EA82F270FA11265B",
-  "size": 5427553,
-  "notes": "JM极简版 2.5.0 —— 换用自建更新源，更新提示与等级说明更准确\n\n· 更新改为从分发渠道获取，检查更新更快、不再依赖第三方发布页\n· 下载完会自动校验安装包完整性，校验不过会提示重新下载\n· 标签屏蔽的等级提示改为按服务端返回展示，不再出现写死的数字\n· 修复部分机型复制文本失败的问题"
+  "version": "2.6.0",
+  "versionCode": 20600,
+  "apkUrl": "https://github.com/zhaclew/jm-builds/releases/download/v2.6.0/app-2.6.0.apk",
+  "sha256": "BA098E2D9D6ED0E813A5AC2F91CAC471104E7A3C5EE36DBC704E6EF4E5AD6EB6",
+  "size": 5740143,
+  "notes": "JM极简版 2.6.0\n\n· 顶栏不再和手机状态栏（时间、电量、信号）重叠，底栏也避开手势条\n· 底栏来回切换首页与分类不再重新加载列表，切回来就是原来那批内容和位置\n· 左侧菜单里的官方广告位移除\n· 左侧菜单的设置区只保留四个选项，去掉中间那行版本说明"
 }
