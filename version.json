@@ -1,8 +1,8 @@
 {
-  "version": "2.7.5",
-  "versionCode": 20705,
-  "apkUrl": "https://github.com/zhaclew/jm-builds/releases/download/v2.7.5/app-2.7.5.apk",
-  "sha256": "A38FDD0954B4379A8EB152F0C233EB6077AC68F62A062F115AB85EBB45120571",
-  "size": 5645405,
-  "notes": "签到状态留住，季 / 卷话号不再重名\n\n- 签到成功会按账号和日期记下当天状态，重开软件也显示已签到；启动时还会自动同步官方记录\n- 四列目录遇到第N季 / 第N卷的章节会带上分组号，显示成 2季1话、3卷1话，不再全是一排第1话\n- 单列模式仍然显示完整话名"
+  "version": "2.7.6",
+  "versionCode": 20706,
+  "apkUrl": "https://github.com/zhaclew/jm-builds/releases/download/v2.7.6/app-2.7.6.apk",
+  "sha256": "E2A531330E1167F9EA5FEC79877298645D647AB84F002A6F4CDE73D962AD8C59",
+  "size": 5434005,
+  "notes": "JM极简版 2.7.6\n\n- 滚动阅读时右侧只保留进度圆点，去掉黑色页码胶囊\n- 设置 → 我的 → 收藏改为分页续载，滑到底自动加载下一页\n- 收藏加载失败会提示原因，并停止自动续载，避免反复报错"
 }
