@@ -1,8 +1,8 @@
 {
-  "version": "2.7.9",
-  "versionCode": 20709,
-  "apkUrl": "https://github.com/zhaclew/jm-builds/releases/download/v2.7.9/app-2.7.9.apk",
-  "sha256": "FCC8261EF0D0991A354C45972F040595E100C2244D29FB5C6AD3B1F1E09B90DB",
-  "size": 5434993,
-  "notes": "JM极简版 2.7.9\n\n- 首页「每周必看」滑到底会自动加载下一页，不再只显示第一页\n- 独立周榜页同样接入续页，期号或类型切换后仍可继续往下加载\n- 加载下一页失败时保留当前内容并提示，不会清空已看到的列表\n- 修复周榜分页判断：官方周榜每页 20 条，之前按 80 条判断，永远认为没有下一页"
+  "version": "2.7.10",
+  "versionCode": 20710,
+  "apkUrl": "https://github.com/zhaclew/jm-builds/releases/download/v2.7.10/app-2.7.10.apk",
+  "sha256": "B6E797D3AF0779D5C1E79261643B7E2086E17FA4824BB418D5FCC8F71AF0A411",
+  "size": 5435525,
+  "notes": "JM极简版 2.7.10\n\n- 修复手机端旧登录态失效时把 5 条线路全部判成连不上的问题；会先尝试续期，续期失败才清理失效登录并以游客模式继续打开首页\n- 线路测速不再携带登录凭证，线路健康只看网络本身通不通\n- HTML 403 不再当成线路故障；旧 token 失效不会拖垮整个首页\n- 说明：首页「每周必看」每期接口本来只有 19–20 条，滑到底只有一页是数据长度，不是少加载了页"
 }
