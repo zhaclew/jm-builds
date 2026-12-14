@@ -1,8 +1,8 @@
 {
-  "version": "2.7.6",
-  "versionCode": 20706,
-  "apkUrl": "https://github.com/zhaclew/jm-builds/releases/download/v2.7.6/app-2.7.6.apk",
-  "sha256": "E2A531330E1167F9EA5FEC79877298645D647AB84F002A6F4CDE73D962AD8C59",
-  "size": 5434005,
-  "notes": "JM极简版 2.7.6\n\n- 滚动阅读时右侧只保留进度圆点，去掉黑色页码胶囊\n- 设置 → 我的 → 收藏改为分页续载，滑到底自动加载下一页\n- 收藏加载失败会提示原因，并停止自动续载，避免反复报错"
+  "version": "2.7.7",
+  "versionCode": 20707,
+  "apkUrl": "https://github.com/zhaclew/jm-builds/releases/download/v2.7.7/app-2.7.7.apk",
+  "sha256": "65B059ABD607770F8E4710797048D8B792B2E5687FAFF23C0292AF7C79D115E1",
+  "size": 5434201,
+  "notes": "JM极简版 2.7.7\n\n- 搜索页滑到后续结果后点进漫画，返回时恢复到原来的位置，不再回到第一页\n- 修复重列表转场较慢时，回顶动作把已保存的搜索位置覆盖成 0\n- 底栏重新点当前搜索 tab 不再强制回顶；系统返回手势的滑动尾巴不再取消位置恢复"
 }
