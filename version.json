@@ -1,8 +1,8 @@
 {
-  "version": "2.7.8",
-  "versionCode": 20708,
-  "apkUrl": "https://github.com/zhaclew/jm-builds/releases/download/v2.7.8/app-2.7.8.apk",
-  "sha256": "ACF007FA20DDED12936B1A808F68F27EECE6FB1B50C5FDB0A36B990E850588F0",
-  "size": 5434733,
-  "notes": "JM极简版 2.7.8\n\n- 详情页点标签/作者/登场人物进入搜索结果，滑几页后点进漫画再返回，恢复到原位置\n- 搜索结果层重新挂载时不再无条件回顶，已加载的后续页继续保留\n- 搜索框空内容提交会把搜索页重置到热词/搜索记录初始态\n- 搜索页顶部下拉刷新同样重置搜索页，清空上一轮查询和结果"
+  "version": "2.7.9",
+  "versionCode": 20709,
+  "apkUrl": "https://github.com/zhaclew/jm-builds/releases/download/v2.7.9/app-2.7.9.apk",
+  "sha256": "FCC8261EF0D0991A354C45972F040595E100C2244D29FB5C6AD3B1F1E09B90DB",
+  "size": 5434993,
+  "notes": "JM极简版 2.7.9\n\n- 首页「每周必看」滑到底会自动加载下一页，不再只显示第一页\n- 独立周榜页同样接入续页，期号或类型切换后仍可继续往下加载\n- 加载下一页失败时保留当前内容并提示，不会清空已看到的列表\n- 修复周榜分页判断：官方周榜每页 20 条，之前按 80 条判断，永远认为没有下一页"
 }
