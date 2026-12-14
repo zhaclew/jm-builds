@@ -1,8 +1,8 @@
 {
-  "version": "2.7.7",
-  "versionCode": 20707,
-  "apkUrl": "https://github.com/zhaclew/jm-builds/releases/download/v2.7.7/app-2.7.7.apk",
-  "sha256": "65B059ABD607770F8E4710797048D8B792B2E5687FAFF23C0292AF7C79D115E1",
-  "size": 5434201,
-  "notes": "JM极简版 2.7.7\n\n- 搜索页滑到后续结果后点进漫画，返回时恢复到原来的位置，不再回到第一页\n- 修复重列表转场较慢时，回顶动作把已保存的搜索位置覆盖成 0\n- 底栏重新点当前搜索 tab 不再强制回顶；系统返回手势的滑动尾巴不再取消位置恢复"
+  "version": "2.7.8",
+  "versionCode": 20708,
+  "apkUrl": "https://github.com/zhaclew/jm-builds/releases/download/v2.7.8/app-2.7.8.apk",
+  "sha256": "ACF007FA20DDED12936B1A808F68F27EECE6FB1B50C5FDB0A36B990E850588F0",
+  "size": 5434733,
+  "notes": "JM极简版 2.7.8\n\n- 详情页点标签/作者/登场人物进入搜索结果，滑几页后点进漫画再返回，恢复到原位置\n- 搜索结果层重新挂载时不再无条件回顶，已加载的后续页继续保留\n- 搜索框空内容提交会把搜索页重置到热词/搜索记录初始态\n- 搜索页顶部下拉刷新同样重置搜索页，清空上一轮查询和结果"
 }
