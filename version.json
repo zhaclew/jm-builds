@@ -1,8 +1,8 @@
 {
-  "version": "2.7.14",
-  "versionCode": 20714,
-  "apkUrl": "https://github.com/zhaclew/jm-builds/releases/download/v2.7.14/app-2.7.14.apk",
-  "sha256": "5F2A367CF38CA7919D5326100A69AB75D5A41F87BE3E1DE49A80FBD2FEB5E95E",
-  "size": 5439541,
-  "notes": "极简版 2.7.14\n\n- 详情页解析不出章节时视为失败，自动尝试备用域名并回退官方接口\n- 阅读页缺少正文校验标记、页码断层或页数与页面标注不一致时判定失败并回退\n- 减少网站局部改版导致空章节、缺页却不回退的情况"
+  "version": "2.7.15",
+  "versionCode": 20715,
+  "apkUrl": "https://github.com/zhaclew/jm-builds/releases/download/v2.7.15/app-2.7.15.apk",
+  "sha256": "A379F85EC394973E3B118D1B2E1130241AC50FB0CC3D43C10745287293D9995B",
+  "size": 5439665,
+  "notes": "- 修复网页源正文页码从 0 开始导致与阅读器页码错位的问题，页码统一从 1 开始，跳页、当前页计数和最后一页跳转与官方接口一致\n- 修复细长薄页的比例被误判为无效的问题，滑出渲染窗口后占位高度与真实高度一致，解决 1497933 连续阅读时页码在 3、6 等相近页之间来回跳的问题"
 }
