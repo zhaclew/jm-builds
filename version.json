@@ -1,8 +1,8 @@
 {
-  "version": "2.7.13",
-  "versionCode": 20713,
-  "apkUrl": "https://github.com/zhaclew/jm-builds/releases/download/v2.7.13/app-2.7.13.apk",
-  "sha256": "E68245662532758E61C8BBEE3B1D8C786816B33643D89A8043046E514FF1C67F",
-  "size": 5439233,
-  "notes": "极简版 2.7.13\n\n- 首页推荐、最新列表、漫画详情和正文阅读改为直接解析网站页面，不再受 App 接口线路慢或宕机影响\n- 网站页面提供四条分流，可在图源设置里切换；封面和正文图仍自动使用可用镜像\n- 登录、收藏、签到、评论等账号功能继续走官方接口；网站源失败时会自动回退到原来的 App 接口\n- 详情页打开后不再等评论加载完才可点击阅读和收藏"
+  "version": "2.7.14",
+  "versionCode": 20714,
+  "apkUrl": "https://github.com/zhaclew/jm-builds/releases/download/v2.7.14/app-2.7.14.apk",
+  "sha256": "5F2A367CF38CA7919D5326100A69AB75D5A41F87BE3E1DE49A80FBD2FEB5E95E",
+  "size": 5439541,
+  "notes": "极简版 2.7.14\n\n- 详情页解析不出章节时视为失败，自动尝试备用域名并回退官方接口\n- 阅读页缺少正文校验标记、页码断层或页数与页面标注不一致时判定失败并回退\n- 减少网站局部改版导致空章节、缺页却不回退的情况"
 }
