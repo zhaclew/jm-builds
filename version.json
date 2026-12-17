@@ -1,8 +1,8 @@
 {
-  "version": "2.7.19",
-  "versionCode": 20719,
-  "apkUrl": "https://github.com/zhaclew/jm-builds/releases/download/v2.7.19/app-2.7.19.apk",
-  "sha256": "1C671838B0CC75290A2655E1AF746238E0367F76835D7BC07CB44B727115B8CD",
-  "size": 5443881,
-  "notes": "## 极简版 v2.7.19\n\n- 修复首页、分类、搜索等标签来回切换时封面先闪没了再淡入的问题，来回切过的列表封面直接复用已画好的画面\n- 标签切换的平移曲线改成更柔和的缓动，滑出去和滑进来都更顺"
+  "version": "2.7.20",
+  "versionCode": 20720,
+  "apkUrl": "https://github.com/zhaclew/jm-builds/releases/download/v2.7.20/app-2.7.20.apk",
+  "sha256": "07346AA4173CE90604DBEE5CB0490C9CB1EBAA5099B1DFB5276243149815139F",
+  "size": 5444157,
+  "notes": "## 极简版 v2.7.20\n\n- 修复首页、分类页各子标签互相切换结束后封面同时闪一下的问题，已加载的封面在切换期间保持稳定\n- 修复首页与分类等底栏页面互相切换时底部导航栏先黑一下再恢复"
 }
