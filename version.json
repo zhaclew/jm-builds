@@ -1,8 +1,8 @@
 {
-  "version": "2.7.15",
-  "versionCode": 20715,
-  "apkUrl": "https://github.com/zhaclew/jm-builds/releases/download/v2.7.15/app-2.7.15.apk",
-  "sha256": "A379F85EC394973E3B118D1B2E1130241AC50FB0CC3D43C10745287293D9995B",
-  "size": 5439665,
-  "notes": "- 修复网页源正文页码从 0 开始导致与阅读器页码错位的问题，页码统一从 1 开始，跳页、当前页计数和最后一页跳转与官方接口一致\n- 修复细长薄页的比例被误判为无效的问题，滑出渲染窗口后占位高度与真实高度一致，解决 1497933 连续阅读时页码在 3、6 等相近页之间来回跳的问题"
+  "version": "2.7.16",
+  "versionCode": 20716,
+  "apkUrl": "https://github.com/zhaclew/jm-builds/releases/download/v2.7.16/app-2.7.16.apk",
+  "sha256": "BB4E1223C966A98E548CC594C16EB725E359746DB9C2B32BEBB5701567BC7AD7",
+  "size": 5441313,
+  "notes": "- 首页分段、分类、搜索、周榜和搜索浮层的滚动位置统一按当前卡片记忆，切回列表更稳定\n- 修复列表翻几页后反复切换页面时列表上下抖动、回不到原位置的问题"
 }
