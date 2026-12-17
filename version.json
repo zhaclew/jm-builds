@@ -1,8 +1,8 @@
 {
-  "version": "2.7.16",
-  "versionCode": 20716,
-  "apkUrl": "https://github.com/zhaclew/jm-builds/releases/download/v2.7.16/app-2.7.16.apk",
-  "sha256": "BB4E1223C966A98E548CC594C16EB725E359746DB9C2B32BEBB5701567BC7AD7",
-  "size": 5441313,
-  "notes": "- 首页分段、分类、搜索、周榜和搜索浮层的滚动位置统一按当前卡片记忆，切回列表更稳定\n- 修复列表翻几页后反复切换页面时列表上下抖动、回不到原位置的问题"
+  "version": "2.7.17",
+  "versionCode": 20717,
+  "apkUrl": "https://github.com/zhaclew/jm-builds/releases/download/v2.7.17/app-2.7.17.apk",
+  "sha256": "9C7CF497684590CA474E053698FBEC2FA98F3E977748F0C2650A401D2305BAB5",
+  "size": 5442521,
+  "notes": "## 极简版 v2.7.17\n\n- 底栏首页、分类、搜索、设置互相切换时整页横向平移过去，不再闪一下\n- 首页分段、分类切换与排序、搜索类型、详情页标签、缓存页标签切换带平移动画\n- 首页「推荐 / 最新 / 每周必看」标签行与分类页「更多」所在标签行高度、字号对齐"
 }
