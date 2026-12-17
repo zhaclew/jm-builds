@@ -1,8 +1,8 @@
 {
-  "version": "2.7.20",
-  "versionCode": 20720,
-  "apkUrl": "https://github.com/zhaclew/jm-builds/releases/download/v2.7.20/app-2.7.20.apk",
-  "sha256": "07346AA4173CE90604DBEE5CB0490C9CB1EBAA5099B1DFB5276243149815139F",
-  "size": 5444157,
-  "notes": "## 极简版 v2.7.20\n\n- 修复首页、分类页各子标签互相切换结束后封面同时闪一下的问题，已加载的封面在切换期间保持稳定\n- 修复首页与分类等底栏页面互相切换时底部导航栏先黑一下再恢复"
+  "version": "2.7.21",
+  "versionCode": 20721,
+  "apkUrl": "https://github.com/zhaclew/jm-builds/releases/download/v2.7.21/app-2.7.21.apk",
+  "sha256": "A43D9C116942B72E806751F2F1B363ED058A2883FEB4A394A5D5061B38A8CD8F",
+  "size": 5445521,
+  "notes": "极简版 2.7.21\n- 网页源会从永久入口和页面线索里自动发现并验证可用域名，记住最近能用的入口，主域名更换后无需等待新版\n- 网页源连续失败后短时间直接走接口，并在后台探测恢复，减少反复等待超时\n- 网页源切换域名后，封面和正文中的相对地址按实际域名解析，图片不再拼到旧域名"
 }
