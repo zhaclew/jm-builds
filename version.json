@@ -1,8 +1,8 @@
 {
-  "version": "2.7.17",
-  "versionCode": 20717,
-  "apkUrl": "https://github.com/zhaclew/jm-builds/releases/download/v2.7.17/app-2.7.17.apk",
-  "sha256": "9C7CF497684590CA474E053698FBEC2FA98F3E977748F0C2650A401D2305BAB5",
-  "size": 5442521,
-  "notes": "## 极简版 v2.7.17\n\n- 底栏首页、分类、搜索、设置互相切换时整页横向平移过去，不再闪一下\n- 首页分段、分类切换与排序、搜索类型、详情页标签、缓存页标签切换带平移动画\n- 首页「推荐 / 最新 / 每周必看」标签行与分类页「更多」所在标签行高度、字号对齐"
+  "version": "2.7.18",
+  "versionCode": 20718,
+  "apkUrl": "https://github.com/zhaclew/jm-builds/releases/download/v2.7.18/app-2.7.18.apk",
+  "sha256": "559F5557165FF6A6FF963A64193A2AE2A8C919F55B6C5D2A1B2DD94C3F19B19A",
+  "size": 5443373,
+  "notes": "## 极简版 v2.7.18\n\n- 首页「推荐 / 最新 / 每周必看」切换时旧内容从一侧滑出、新内容从另一侧滑入，像左右翻页一样整屏平移\n- 分类、搜索、详情页与缓存页内部切换同样整屏平移，列表高度不同或已经向下滚动时也不错位\n- 修复底栏在首页、分类等页面之间快速来回切换时先闪一下另一页再弹回的问题"
 }
