@@ -1,8 +1,8 @@
 {
-  "version": "2.7.21",
-  "versionCode": 20721,
-  "apkUrl": "https://github.com/zhaclew/jm-builds/releases/download/v2.7.21/app-2.7.21.apk",
-  "sha256": "A43D9C116942B72E806751F2F1B363ED058A2883FEB4A394A5D5061B38A8CD8F",
-  "size": 5445521,
-  "notes": "极简版 2.7.21\n- 网页源会从永久入口和页面线索里自动发现并验证可用域名，记住最近能用的入口，主域名更换后无需等待新版\n- 网页源连续失败后短时间直接走接口，并在后台探测恢复，减少反复等待超时\n- 网页源切换域名后，封面和正文中的相对地址按实际域名解析，图片不再拼到旧域名"
+  "version": "2.7.22",
+  "versionCode": 20722,
+  "apkUrl": "https://github.com/zhaclew/jm-builds/releases/download/v2.7.22/app-2.7.22.apk",
+  "sha256": "775D1BC886B5205FEE34BBB82E423E3A457189835AC9FC6920C1ED916E80CC49",
+  "size": 5446193,
+  "notes": "极简版 2.7.22\n- 进入网页源时并发测速一次，自动选最快的域名当首选，30 分钟内沿用这个选择\n- 首选域名 1.2 秒内没响应就并发尝试其它域名，不用等满超时；晚到的成功域名不会抢走首选\n- 修复返回键容易一次退多层、直接回首页或退出 App 的问题，Android 返回只走系统一条通道"
 }
