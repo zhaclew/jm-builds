@@ -1,8 +1,8 @@
 {
-  "version": "2.7.22",
-  "versionCode": 20722,
-  "apkUrl": "https://github.com/zhaclew/jm-builds/releases/download/v2.7.22/app-2.7.22.apk",
-  "sha256": "775D1BC886B5205FEE34BBB82E423E3A457189835AC9FC6920C1ED916E80CC49",
-  "size": 5446193,
-  "notes": "极简版 2.7.22\n- 进入网页源时并发测速一次，自动选最快的域名当首选，30 分钟内沿用这个选择\n- 首选域名 1.2 秒内没响应就并发尝试其它域名，不用等满超时；晚到的成功域名不会抢走首选\n- 修复返回键容易一次退多层、直接回首页或退出 App 的问题，Android 返回只走系统一条通道"
+  "version": "2.7.23",
+  "versionCode": 20723,
+  "apkUrl": "https://github.com/zhaclew/jm-builds/releases/download/v2.7.23/app-2.7.23.apk",
+  "sha256": "299071695D95C1732BD2B32BDF6832C4D4188FAFDB13F81CC3A49DF7651570A6",
+  "size": 5446977,
+  "notes": "返回列表不再慢一拍：列表与封面保持存活，返回改用即时滑动转场，封面不再先黑屏再闪出来；修复返回时滚动位置偏移。"
 }
